@@ -1,11 +1,26 @@
-The objective of this project is to develop a taxonomy and ontology to bridge the gap between digital solutions aiming to facilitate human economic activity and the practical requirements needed to enforce obligations in the physical realm - i.e. provide digital documentation ('evidence') which satisfies legal standards and requirements in the relevant jurisdictions. While the ontological aspects identify and distinguish concepts and their relationships, the taxonomy formalizes the hierarchical relationships among concepts and specifies the term to be used to refer to each, prescribing structure and terminology.
+# DVG · Intent and digital evidence
 
-Interoperability of digital solutions need to necessarily start on the natural language level, moving to the semantic level (where necessary within the appropriate discipline), further to linguistics, and finally to high-level coding languages, and ultimately math.
+**How can a digital record show what someone actually meant to do?** DVG is a vocabulary project started in 2021. It connects everyday language about decisions to the records that software can preserve.
 
-As such this project provides a [Wiki](https://github.com/sustany/dvg/wiki), and list of terms which require IRL definitions before creating project outlines for (decentralized) software solutions, in particular blockchains and directed acyclic graphs. To that extent we find it unhelpful to refer to these applications as protocols, as they necessarily live in true protocol environment, making use of the later (blockchains are 'protocols' in a business logic sense, but functionally are applications within network technologies).
+[Browse the original wiki](https://github.com/sustany/dvg/wiki) · [Read about agency](https://github.com/sustany/dvg/wiki/Agency) · [Work through an example](REVIEW-EXAMPLE.md)
 
-The wider objective is to facilitate the development of a human-centered network (web), in which individuals regain agency and control over the feedback mechanisms technologies provide to them.
+## One request, four different claims
 
-Importantly, this is **not** a philosophical 'exercise' but rather a practical one, which presupposes that a central tenet of innovation through technology is the increase of human productivity, freeing up individuals energies and attention ([agency](https://github.com/sustany/dvg/wiki/Agency)) - measured in time - that these can deliberately assign to leisure activities or higher order pursuits, such as the accumulation of knowledge or wealth. Or, in other words, reverse the paradigm of platforms which most often deploy social-engineering tactics against their users, to empower the user to "social-engineer" himself, setting overridings objectives based on his values before engaging with digital solutions.
+Imagine a person asks an assistant to draft a letter.
 
-For the current state of the taxonomy see the [Wiki](https://github.com/sustany/dvg/wiki).
+| Claim | Evidence a reviewer could look for | What remains open |
+| --- | --- | --- |
+| The person intended to write | A request to prepare a draft | Did they want it sent? |
+| The person approved a version | A decision tied to the text and recipient | Did the service act on it? |
+| The service carried out the action | A record of the exact submission | Did it arrive? |
+| The destination received it | An acknowledgment from the receiving system | Did anyone read it? |
+
+## How this work fits together
+
+The original project starts with language, then organizes concepts and their relationships so different software systems can use them consistently. A term such as “sent” needs a specific event behind it.
+
+Later work on the [Open Legal Intake Protocol](https://olip.ai/governance/) applies a related question to sharing information with a lawyer. DVG remains an independent research project. Its examples describe possible evidence and make no claim about legal admissibility.
+
+## Suggest a definition
+
+Use the [review exercise](REVIEW-EXAMPLE.md). Give the term, a fictional example, a counterexample and the observation that would distinguish them. Keep personal and client information out of the discussion.
