@@ -4,6 +4,14 @@
 
 [Browse the original wiki](https://github.com/sustany/dvg/wiki) · [Read about agency](https://github.com/sustany/dvg/wiki/Agency) · [Work through an example](REVIEW-EXAMPLE.md)
 
+## Does a saved draft authorize sending?
+
+`python3 review/example.py`
+
+The human decision applies only to version 2 for Office A. The program rejects version 3 and Office B.
+
+[Reproduce the checks](review/RESULTS.md) · [GitHub runs](https://github.com/sustany/dvg/actions)
+
 ## One request, four different claims
 
 Imagine a person asks an assistant to draft a letter.
